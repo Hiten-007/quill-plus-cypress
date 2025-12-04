@@ -1,0 +1,79 @@
+[
+  {
+    "keyword": "Feature",
+    "name": "Practice Test",
+    "line": 1,
+    "id": "practice-test",
+    "tags": [],
+    "uri": "Practice.feature",
+    "elements": [
+      {
+        "id": "practice-test;attempt-practice-test",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Attempt Practice Test",
+        "tags": [],
+        "type": "scenario",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I visited login page",
+            "result": {
+              "status": "passed",
+              "duration": 2651000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "I entered phone number \"9987920919\" and otp \"998877\"",
+            "result": {
+              "status": "failed",
+              "duration": 1474000000,
+              "error_message": "AbortError: The following error originated from your application code, not from Cypress. It was caused by an unhandled promise rejection.\n\n  > Registration failed - push service not available\n\nWhen Cypress detects uncaught errors originating from your application it will automatically fail the current test.\n\nThis behavior is configurable, and you can choose to turn this off by listening to the `uncaught:exception` event.\n\nhttps://on.cypress.io/uncaught-exception-from-application"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I opened practice section",
+            "result": {
+              "status": "skipped"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "I selected random subject",
+            "result": {
+              "status": "skipped"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I selected random chapter and started the test",
+            "result": {
+              "status": "skipped"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I attempted a test",
+            "result": {
+              "status": "skipped"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

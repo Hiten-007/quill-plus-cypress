@@ -1,0 +1,28 @@
+{
+  "name": "quillplus",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "cypress": "^15.5.0",
+    "cypress-cucumber-preprocessor": "^4.3.1",
+    "cypress-xpath": "^2.0.1",
+    "multiple-cucumber-html-reporter": "^3.9.3"
+  },
+  "cypress-cucumber-preprocessor": {
+    "nonGlobalStepDefinition": false,
+    "step_definitions": "cypress/e2e/stepdefinitions",
+    "cucumberJson": {
+      "generate": true,
+      "outputFolder": "./cypress/cucumber-json",
+      "fileprefix": "",
+      "fileSuffix": ".cucumber"
+    }
+  },
+  "description": ""
+}
