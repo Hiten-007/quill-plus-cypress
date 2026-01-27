@@ -54,6 +54,7 @@ The framework automates key user flows, including:
 The project follows a clean and simplified structure:
 
 cypress
+
 ├── e2e → Feature files and test scenarios
 
 ├── stepDefs → Global step definitions
