@@ -1,4 +1,4 @@
-# Quill Plus | Automation Testing
+# Quill Plus
 
 An end-to-end UI automation testing framework built using Cypress and Cucumber, following Behavior-Driven Development (BDD) principles to ensure reliable, maintainable, and scalable test execution.
 
@@ -55,9 +55,13 @@ The project follows a clean and simplified structure:
 
 cypress
 ├── e2e → Feature files and test scenarios
+
 ├── stepDefs → Global step definitions
+
 ├── support → Custom commands, hooks, utilities
+
 ├── fixtures → Test data, mocks, stubs
+
 ├── plugins → Cypress-Cucumber preprocessors
 
 ---
